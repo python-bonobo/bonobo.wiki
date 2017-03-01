@@ -55,3 +55,16 @@ Still a lot of things to do here for a 1.0 candidate.
 
 As we're requiring python 3.5+, we can consider annotations are available whatever happens. It would be a great usage to use them to define input data validation (and output), while having better readability for transformations.
 
+## Unrecoverable errors versus recoverable errors
+
+For now, any exception happening stops the flow for the current row but let the transformation graph continue its execution with next row.
+
+Sometimes, the error happening just means we won't be able to finish the transformation, and there should be a way to pass this message to the executor.
+
+## Control flow
+
+Can we return a token to say "I will ignore whatever you send me next, no need to compute more"? What side effect does that have (for example how to tell read and write apart, or check that nobody else use the read data before stopping the reader?)
+
+Can we interrupt, serialize, resume, step-debug a transformation graph? 
+
+
