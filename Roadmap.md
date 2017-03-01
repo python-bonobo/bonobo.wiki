@@ -51,3 +51,7 @@ Can we better type hint things for editors like PyCharm ?
 
 Still a lot of things to do here for a 1.0 candidate.
 
+## Annotations for type hinting and validation
+
+As we're requiring python 3.5+, we can consider annotations are available whatever happens. It would be a great usage to use them to define input data validation (and output), while having better readability for transformations.
+
