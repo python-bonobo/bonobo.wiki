@@ -1,4 +1,4 @@
-# Standard transformation library
+## Standard transformation library
 
 We need a complete "stdlib".
 
@@ -8,7 +8,7 @@ We need a complete "stdlib".
 * Dictionary maps
 * Outputs (console ...)
 
-# Service registry and dependency injection
+## Service registry and dependency injection
 
 Graph elements (or data transformations) should be able to define what kind of dependencies they have, and let the execution context inject the real implementation.
 
@@ -17,10 +17,37 @@ Graph elements (or data transformations) should be able to define what kind of d
 * API-based services (and especially OAuth-orized services)
 * HTTP client (with or without caching, and/or proxies)
 
-# Threadsafe console handler
+## Threadsafe console handler
 
 Printing to stdout/stderr have a few problems right now, especially if we're using a threaded strategy. Can we replace stdout/stderr by a buffer collection that outputs everything using a plugin?
 
-# Standard project structure / initializer / updater
+## Standard project structure / initializer / updater
 
 We need a way to create a standard ETL project, update it, and directives to structure projects in a coherent manner. There is already partial work using the optional edgy.project dependency today, that enables "bonobo init" command line task, but it's lacking explicit directives about how to structure things once you're there.
+
+## Stable 1.0 class tree
+
+A lot of things are "about correct" for 1.0, but class tree is not complete. We should define a 1.0 (as in semver major version 1) class tree and API.
+
+* Graph
+* Node
+* Execution contexts (GraphExecutionContext, NodeExecutionContext, PluginExecutionContext, ...)
+* Execution strategies (Naive, Pool, ThreadPool, ProcessPool, ...)
+* Bags (Bag, ErrorBag, InheritingBag, ...)
+
+## Support for coroutines for random order transformations.
+
+Sometimes, input to output order does not really matter. Using an event loop and asynchronous functions would be a nice way to define that, as it allows a row to be slower to transform than the next, still not block the next one. Great use cases with http (or network) related transformations.
+
+## Stable Context Processor API
+
+Context Processors are currently a way to inject variables to a transformation, tied to an execution context. It keeps the transformations state-less, which is great, but maybe it's not easy enough to understand and use ? Let's think more about that.
+
+## Helpers for IDEs
+
+Can we better type hint things for editors like PyCharm ?
+
+## Documentation and tutorials
+
+Still a lot of things to do here for a 1.0 candidate.
+
