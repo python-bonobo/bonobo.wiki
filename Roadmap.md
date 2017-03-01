@@ -67,4 +67,6 @@ Can we return a token to say "I will ignore whatever you send me next, no need t
 
 Can we interrupt, serialize, resume, step-debug a transformation graph? 
 
+## Configuration
 
+Configurables should support positional arguments, and stdlib classes that have required, obvious kwargs should use it for those.
