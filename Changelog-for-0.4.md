@@ -8,8 +8,8 @@ On branch develop.
 
 ## New features
 
-* [cli] Allow to run directories or modules using "bonobo run" (4e4a358). (needs: tests, doc)
-* [std] New PrettyPrinter and deprecate old crappy modules (c56d497). (needs: more dev, tests, doc, deprecate old)
+* [cli] Allow to run directories or modules using "bonobo run". (needs: tests, doc)
+* [std] New PrettyPrinter and deprecate old crappy modules. (needs: more dev, tests, doc, deprecate old)
 * [std] Transformation factory (#76). (https://github.com/hartym/bonobo/tree/transformation_factory)
 * [std] XML readers and writers (#74). (https://github.com/hartym/bonobo/tree/feature/xmlhandlers)
 
