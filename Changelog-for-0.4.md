@@ -22,7 +22,7 @@ On branch develop.
 * Better error display (329296c).
 * Code sweeping (ecfdc81).
 
-# Random notes
+# Random notes & ideas
 
 * ContextCurrifier -> ContextStack? Is there any way to use something like contextlib.ExitStack?
 * Default HTTP service using requests? Ability to override, to use custom session, throttler, etc...
