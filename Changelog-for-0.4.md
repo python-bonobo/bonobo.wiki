@@ -21,3 +21,7 @@ On branch develop.
 
 * Better error display (329296c).
 * Code sweeping (ecfdc81).
+
+# Random notes
+
+* ContextCurrifier -> ContextStack? Is there any way to use something like contextlib.ExitStack?
