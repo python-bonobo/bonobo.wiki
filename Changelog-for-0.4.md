@@ -1,6 +1,6 @@
 Changelog for future 0.4 version, under development.
 
-[Project changelog](http://docs.bonobo-project.org/en/latest/changelog.html) [Issues](https://github.com/python-bonobo/bonobo/milestone/1)
+[Project changelog](http://docs.bonobo-project.org/en/latest/changelog.html) - [Issues](https://github.com/python-bonobo/bonobo/milestone/1)
 
 # 0.4 (under development)
 
