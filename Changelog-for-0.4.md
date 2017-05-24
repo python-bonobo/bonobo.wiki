@@ -25,3 +25,4 @@ On branch develop.
 # Random notes
 
 * ContextCurrifier -> ContextStack? Is there any way to use something like contextlib.ExitStack?
+* Default HTTP service using requests? Ability to override, to use custom session, throttler, etc...
