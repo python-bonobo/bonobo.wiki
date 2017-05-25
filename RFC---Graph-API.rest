@@ -14,22 +14,19 @@ Goals
 Example 1: simple fork
 ======================
 
-.. figure:: https://g.gravizo.com/svg?digraph%20G%20{%20rankdir%20=%20LR;%20A%20-%3E%20B;%20B%20-%3E%20C;%20B%20-%3E%20D;%20C%20-%3E%20C1;%20D%20-%3E%20D1;%20}
+.. figure:: https://g.gravizo.com/svg?digraph%20G%20{%20rankdir%20=%20LR;%20A%20-%3E%20B;%20B%20-%3E%20C%20-%3E%20C1;%20B%20-%3E%20D%20-%3E%20D1;%20}
 
 .. code-block:: dot
 
     digraph G {
-    rankdir = LR;
+      rankdir = LR;
       A -> B;
-      B -> C;
-      B -> D;
-      C -> C1;
-      D -> D1;
+      B -> C -> C1;
+      B -> D -> D1;
     }
 
-
-Current
-:::::::
+Current API
+:::::::::::
 
 .. code-block:: python
 
@@ -67,11 +64,71 @@ Inheritance
 Example 2: simple join
 ======================
 
+.. figure:: https://g.gravizo.com/svg?digraph%20G%20{%20rankdir%20=%20LR;%20A1%20-%3E%20A2%20-%3E%20C;%20B1%20-%3E%20B2%20-%3E%20C;%20C%20-%3E%20D;%20}
+
+.. code-block:: dot
+
+    digraph G {
+    rankdir = LR;
+      A1 -> A2 -> C;
+      B1 -> B2 -> C;
+      C -> D;
+    }
+
+Current API
+:::::::::::
+
+.. code-block:: python
+
+    graph = bonobo.Graph()
+
+    graph.add_chain(C, D, _input=None, _name='trunk')
+    graph.add_chain(A1, A2, _output='trunk')
+    graph.add_chain(B1, B2, _output='trunk')
+
+
+Future (ideas, not decided)
+:::::::::::::::::::::::::::
+
+Imperative
+----------
+
+.. code-block:: python
+
+    graph = bonobo.Graph()
+
+    graph += (A1, A2)
+    graph += (B1, B2)
+    graph[(A1, A2)] += (C, D)  # ???
 
 Example 3: bubble
 =================
 
+.. figure:: https://g.gravizo.com/svg?digraph%20G%20{%20rankdir%20=%20LR;%20A%20-%3E%20B;%20B%20-%3E%20C1%20-%3E%20C2%20-%3E%20F;%20B%20-%3E%20D1%20-%3E%20D2%20-%3E%20F;%20B%20-%3E%20E1%20-%3E%20E2%20-%3E%20F;%20F%20-%3E%20G;%20}
 
+.. code-block:: dot
+
+    digraph G {
+      rankdir = LR;
+      A -> B;
+      B -> C1 -> C2 -> F;
+      B -> D1 -> D2 -> F;
+      B -> E1 -> E2 -> F;
+      F -> G;
+    }
+
+Current API
+:::::::::::
+
+.. code-block:: python
+
+    graph = bonobo.Graph()
+
+    graph.add_chain(A, B)
+    graph.add_chain(F, G, _input=None, _name='trunk')
+    graph.add_chain(C1, C2, _input=B, _output='trunk')
+    graph.add_chain(D1, D2, _input=B, _output='trunk')
+    graph.add_chain(E1, E2, _input=B, _output='trunk')
 
 Random notes and ideas
 ======================
