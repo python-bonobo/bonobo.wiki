@@ -15,6 +15,19 @@ Example 1: simple fork
 ======================
 
 .. figure:: https://g.gravizo.com/svg?digraph%20G%20{%20rankdir%20=%20LR;%20A%20-%3E%20B;%20B%20-%3E%20C;%20B%20-%3E%20D;%20C%20-%3E%20C1;%20D%20-%3E%20D1;%20}
+
+.. code-block:: dot
+
+    digraph G {
+    rankdir = LR;
+      A -> B;
+      B -> C;
+      B -> D;
+      C -> C1;
+      D -> D1;
+    }
+
+
 Current
 :::::::
 
@@ -50,6 +63,15 @@ Inheritance
             self += (A, B)
             self[B] += (C, C1)
             self[B] += (D, D1)
+
+Example 2: simple join
+======================
+
+
+Example 3: bubble
+=================
+
+
 
 Random notes and ideas
 ======================
