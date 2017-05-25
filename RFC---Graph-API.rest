@@ -10,8 +10,9 @@ Goals
   * Factory
 * Graph visualization (using graphviz).
 
-Example 1
-=========
+
+Example 1: simple fork
+======================
 
 .. figure:: https://g.gravizo.com/svg?digraph%20G%20{%20A%20-%3E%20B;%20B%20-%3E%20C;%20B%20-%3E%20D;%20C%20-%3E%20C1;%20D%20-%3E%20D1;%20}
 
@@ -20,12 +21,36 @@ Current
 
 .. code-block:: python
 
-    import bonobo
     graph = bonobo.Graph()
 
-    graph.add_chain(A, B, _name='trunk')
+    graph.add_chain(A, B)
     graph.add_chain(C, C1, _input=B)
     graph.add_chain(D, D1, _input=B)
+
+Future (ideas, not decided)
+:::::::::::::::::::::::::::
+
+Imperative
+----------
+
+.. code-block:: python
+
+    graph = bonobo.Graph()
+
+    graph += (A, B)
+    graph[B] += (C, C1)
+    graph[B] += (D, D1)
+
+Inheritance
+-----------
+
+.. code-block:: python
+
+    class MyGraph(bonobo.Graph):
+        def setup(self):  # setup? init? how to pass arguments?
+            self += (A, B)
+            self[B] += (C, C1)
+            self[B] += (D, D1)
 
 Random notes and ideas
 ======================
