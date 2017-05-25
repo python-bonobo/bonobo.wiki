@@ -8,6 +8,8 @@ Goals
   * Graph subclass ?
   * «bubble»
   * Factory
+* There should be a way to reference any point in the graph, and it should allow to have more than one node containing the same value.
+* There should be a way to extend a graph, either by inserting new nodes, removing some nodes, or overriding some nodes.
 * Graph visualization (using graphviz).
 
 
