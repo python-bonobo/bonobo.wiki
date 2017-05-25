@@ -14,8 +14,7 @@ Goals
 Example 1: simple fork
 ======================
 
-.. figure:: https://g.gravizo.com/svg?digraph%20G%20{%20A%20-%3E%20B;%20B%20-%3E%20C;%20B%20-%3E%20D;%20C%20-%3E%20C1;%20D%20-%3E%20D1;%20}
-
+.. figure:: https://g.gravizo.com/svg?digraph%20G%20{%20rankdir%20=%20LR;%20A%20-%3E%20B;%20B%20-%3E%20C;%20B%20-%3E%20D;%20C%20-%3E%20C1;%20D%20-%3E%20D1;%20}
 Current
 :::::::
 
