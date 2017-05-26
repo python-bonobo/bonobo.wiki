@@ -27,24 +27,17 @@ Example 1: simple fork
       B -> D -> D1;
     }
 
-Current API
-:::::::::::
-
 .. code-block:: python
 
+    # Current API
+    
     graph = bonobo.Graph()
 
     graph.add_chain(A, B)
     graph.add_chain(C, C1, _input=B)
     graph.add_chain(D, D1, _input=B)
 
-Future (ideas, not decided)
-:::::::::::::::::::::::::::
-
-Imperative
-----------
-
-.. code-block:: python
+    # Future proposal 1, using operators
 
     graph = bonobo.Graph()
 
@@ -52,16 +45,26 @@ Imperative
     graph[B] += (C, C1)
     graph[B] += (D, D1)
 
-Inheritance
------------
-
-.. code-block:: python
+    # ... or using inheritance
 
     class MyGraph(bonobo.Graph):
         def setup(self):  # setup? init? how to pass arguments?
             self += (A, B)
             self[B] += (C, C1)
             self[B] += (D, D1)
+
+    # Future proposal 2:
+
+    graph = bonobo.Graph()
+    graph.append(A, B)  # implicit "BEGIN"
+    # ...or graph[BEGIN].append ?
+    graph[B].append(C, C1)
+    graph[B].append(D, D1)
+
+    # pro : this is "list-like"
+    # con : can't have twice the same node in the graph, but maybe can overcome that with some way to specify
+    #       which one we talk about if there is ambiguity ?
+
 
 Example 2: simple join
 ======================
