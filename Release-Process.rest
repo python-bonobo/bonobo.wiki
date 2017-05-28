@@ -52,7 +52,7 @@ Forth-port maintenance to current development branch:
     $ # resolve eventual conflicts
     $ edgy-project update
     $ git commit
-    $ git push origin develop
+    $ git push
 
 Then pull-request, wait for continuous integration, merge.
 
