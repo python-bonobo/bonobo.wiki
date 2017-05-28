@@ -54,8 +54,12 @@ Forth-port maintenance to current development branch:
 
 Then pull-request, wait for continuous integration, merge.
 
-
 *TODO: REWRITE EVERYTHING BELOW THIS LINE AND REMOVE FROM PROJECT DOC*
+
+Minor release
+:::::::::::::
+
+
 
 How to make a minor or major release?
 :::::::::::::::::::::::::::::::::::::
