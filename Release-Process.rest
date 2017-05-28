@@ -14,7 +14,7 @@ Release management in bonobo requires the following additional requirements
 Maintenance Release
 :::::::::::::::::::
 
-Maintenance releases contains only
+Maintenance releases are patch-level versions (x.y.*) and only contains:
 
 * Bugfixes
 * Dependencies frozen versions number updates (keeping same wide requirement)
