@@ -8,8 +8,7 @@ Release management in bonobo requires the following additional requirements
 
 .. code-block:: shell-session
 
-    $ pip install -U pip wheel twine
-    $ pip install git-semver edgy-project
+    pip install -U pip wheel twine git-semver edgy-project
 
 Maintenance Release
 :::::::::::::::::::
@@ -21,19 +20,18 @@ Maintenance releases are patch-level versions (x.y.*) and only contains:
 
 .. code-block:: shell-session
 
-    $ # dependencies...
-    $ rm requirements*.txt
-    $ edgy-project update
+    # dependencies...
+    rm requirements*.txt && edgy-project update
 
-    $ # merge upstream
-    $ git fetch upstream
-    $ git merge upstream/master
+    # merge upstream
+    git fetch upstream
+    git merge upstream/master
 
 Then use http://rdc.li/r to make the release.
 
 Changelog help:
 
-    $ git diff 0.3.0.. -- requirements* | grep '^+' | grep -v '^+++' | sort -u | sed 's/^+/  * /g'
+    git diff 0.3.0.. -- requirements* | grep '^+' | grep -v '^+++' | sort -u | sed 's/^+/  * /g'
 
 Once the release is made, a few additional steps are required:
 
@@ -41,18 +39,18 @@ Build public docker images:
 
 .. code-block:: shell-session
 
-    $ python -m bonobo_docker build --version $VERSION --push
+    python -m bonobo_docker build --version $VERSION --push
 
 Forth-port maintenance to current development branch:
 
 .. code-block:: shell-session
 
-    $ git checkout develop
-    $ git merge master
-    $ # resolve eventual conflicts
-    $ edgy-project update
-    $ git commit
-    $ git push
+    git checkout develop
+    git merge master
+    # ... resolve eventual conflicts
+    edgy-project update
+    git commit
+    git push
 
 Then pull-request, wait for continuous integration, merge.
 
