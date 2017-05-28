@@ -20,6 +20,10 @@ On branch develop.
 
 ## Bugfixes
 
+## Extensions
+
+* First release officially supporting bonobo-docker extension. See https://www.bonobo-project.org/with/docker.
+
 ## Miscellaneous
 
 * Better error display (329296c).
