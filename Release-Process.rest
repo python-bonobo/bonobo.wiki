@@ -1,9 +1,49 @@
 
 For now, reference at http://rdc.li/r
 
-Additional checklist:
+Requirements
+::::::::::::
 
-* make format
+Release management in bonobo requires the following additional requirements
+
+.. code-block:: shell-session
+
+    $ pip install -U pip wheel twine
+    $ pip install git-semver edgy-project
+
+Maintenance Release
+:::::::::::::::::::
+
+Maintenance releases contains only
+
+* Bugfixes
+* Dependencies frozen versions number updates (keeping same wide requirement)
+
+.. code-block:: shell-session
+
+    $ # dependencies...
+    $ rm requirements*.txt
+    $ edgy-project update
+
+    $ # merge upstream
+    $ git fetch upstream
+    $ git merge upstream/master
+
+Then use http://rdc.li/r to make the release.
+
+Changelog help:
+
+    $ git diff 0.3.0.. -- requirements* | grep '^+' | grep -v '^+++' | sort -u | sed 's/^+/  * /g'
+
+Once the release is made, a few additional steps are required:
+
+Build public docker images:
+
+.. code-block:: shell-session
+
+    $ python -m bonobo_docker build --push
+
+*TODO: REWRITE EVERYTHING BELOW THIS LINE AND REMOVE FROM PROJECT DOC*
 
 How to make a minor or major release?
 :::::::::::::::::::::::::::::::::::::
