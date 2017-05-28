@@ -43,6 +43,20 @@ Build public docker images:
 
     $ python -m bonobo_docker build --push
 
+Forth-port maintenance to current development branch:
+
+.. code-block:: shell-session
+
+    $ git checkout develop
+    $ git merge master
+    $ # resolve eventual conflicts
+    $ edgy-project update
+    $ git commit
+    $ git push origin develop
+
+Then pull-request, wait for continuous integration, merge.
+
+
 *TODO: REWRITE EVERYTHING BELOW THIS LINE AND REMOVE FROM PROJECT DOC*
 
 How to make a minor or major release?
