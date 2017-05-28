@@ -41,7 +41,7 @@ Build public docker images:
 
 .. code-block:: shell-session
 
-    $ python -m bonobo_docker build --push
+    $ python -m bonobo_docker build --version=$VERSION --push
 
 Forth-port maintenance to current development branch:
 
