@@ -23,6 +23,7 @@ On branch develop.
 ## Extensions
 
 * First release officially supporting bonobo-docker extension. See https://www.bonobo-project.org/with/docker.
+* Docker extension can be now installed using the "docker" extra on bonobo (`pip install bonobo[docker]`).
 
 ## Miscellaneous
 
