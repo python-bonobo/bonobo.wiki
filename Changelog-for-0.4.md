@@ -16,9 +16,15 @@ On branch develop.
 * [std] Transformation factory (#76). (https://github.com/hartym/bonobo/tree/transformation_factory)
 * [std] XML readers and writers (#74). (https://github.com/hartym/bonobo/tree/feature/xmlhandlers)
 
+## Extensions
+
+* [jupyter] Jupyter widget now displays the status in topological order, like console.
+
 ## Internals
 
 ## Bugfixes
+
+* [jupyter] Fixes jupyter widget.
 
 ## Extensions
 
