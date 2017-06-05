@@ -11,6 +11,7 @@ On branch develop.
 * [cli] Allow to run directories or modules using "bonobo run". (needs: tests, doc)
 * [cli] Bonobo version command now shows where the package is installed, and an optional "--all/-a" flag show all extensions in the same way. (#81, needs: tests, doc)
 * [cli] Bonobo run flag "--install/-I" allow to pip install a requirements.txt file if run targets a directory. (#71, needs: tests, doc)
+* [cli] Adds python logging facility configuration in bonobo cli commands.
 * [config] `Exclusive(...)` context manager locks an object usage to one thread at a time. ([docs](http://docs-dev.bonobo-project.org/en/develop/guide/services.html#solving-concurrency-problems))
 * [std] New PrettyPrinter and deprecate old crappy modules. (needs: more dev, tests, doc, deprecate old)
 * [std] Transformation factory (#76). (https://github.com/hartym/bonobo/tree/transformation_factory)
