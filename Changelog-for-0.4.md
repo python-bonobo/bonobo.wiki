@@ -18,6 +18,8 @@ On branch develop.
 
 ## Internals
 
+* [cli] ConsoleOutputPlugin now buffers stdout to avoid terminal conflicts.
+
 ## Bugfixes
 
 * [jupyter] Fixes jupyter widget.
