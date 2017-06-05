@@ -16,10 +16,6 @@ On branch develop.
 * [std] Transformation factory (#76). (https://github.com/hartym/bonobo/tree/transformation_factory)
 * [std] XML readers and writers (#74). (https://github.com/hartym/bonobo/tree/feature/xmlhandlers)
 
-## Extensions
-
-* [jupyter] Jupyter widget now displays the status in topological order, like console.
-
 ## Internals
 
 ## Bugfixes
@@ -30,6 +26,7 @@ On branch develop.
 
 * First release officially supporting bonobo-docker extension. See https://www.bonobo-project.org/with/docker.
 * Docker extension can be now installed using the "docker" extra on bonobo (`pip install bonobo[docker]`).
+* Jupyter widget now displays the status in topological order, like console.
 
 ## Miscellaneous
 
