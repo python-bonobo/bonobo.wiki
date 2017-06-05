@@ -20,6 +20,7 @@ On branch develop.
 ## Internals
 
 * [cli] ConsoleOutputPlugin now buffers stdout to avoid terminal conflicts.
+* [core] New default input/output format of transformations should be kwargs-based, instead of first-argument based. The rationale behind this is that it does not make any sense to put a dict as the only argument of a transformation knowing that python has a well supported syntax to do so already. Of course, it may break some of your transformations but you can require the old behaviour by setting the IOFORMAT=arg0 environment variable.
 
 ## Bugfixes
 
