@@ -41,6 +41,12 @@ Build public docker images:
 
     python -m bonobo_docker build --version $VERSION --push
 
+Or from BDK:
+
+.. code-block:: shell-session
+
+    VERSION=`cd bonobo; python setup.py --version` python -m bonobo_docker build --version $VERSION --push
+
 Forth-port maintenance to current development branch:
 
 .. code-block:: shell-session
