@@ -1,3 +1,8 @@
+NOT THE ACTUAL API, NOR WHAT IS PLANNED TO BE IMPLEMENTED. IT IS A PROPOSAL, WHICH WILL CHANGE.
+
+@jelloslinger: proposal is not better than actual explicit api, not for it.
+@hartym: we need something that allows to define graph in the human logical order, instead of "end first" if multiple chains as input.
+
 Graph API is for now very minimalist, and that was a choice. Better not implement too much before we exactly know what we want. Now that the standard library starts to be a bit more stuffed, let's think about how we can enhance this API.
 
 Goals
