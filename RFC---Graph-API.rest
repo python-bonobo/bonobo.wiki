@@ -1,9 +1,15 @@
-NOT THE ACTUAL API, NOR WHAT IS PLANNED TO BE IMPLEMENTED. IT IS A PROPOSAL, WHICH WILL CHANGE.
+*The purpose of this page is to generate ideas around the implementation of the Graph API.  Comments are welcome!*
 
 Comments:
 
-* @jelloslinger: proposal is not better than actual explicit api, not for it.
-* @hartym: we need something that allows to define graph in the human logical order, instead of "end first" if multiple chains as input.
+* @jelloslinger
+    * thumbs up on the current API (seems that is all you need for a minimum viable product)
+    * of all the suggestions below, in favor of Future Proposal #1 (operators)
+    * any convenience notation/operators/methods should use the current API under the hood.  Most (if not all) features of the current API would need to be expressible.
+    * not sure if I'm a fan of using inheritance at this point
+* @hartym
+    * we need something that allows graphs to be defined in a logical order.  The API should be intuitive to developers familiar with ETL and some programming.
+    * As an example in the current API, you need to explicitly specify which chain to "end first" if multiple chains are specified at input.  The new proposal should make this more apparent.
 
 Graph API is for now very minimalist, and that was a choice. Better not implement too much before we exactly know what we want. Now that the standard library starts to be a bit more stuffed, let's think about how we can enhance this API.
 
