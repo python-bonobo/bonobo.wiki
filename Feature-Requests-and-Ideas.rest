@@ -1,0 +1,17 @@
+Batching updates, windows
+=========================
+
+* Ability to "group" x lines together then updating in batches.
+
+Rolling windows
+===============
+
+* abc, bcd, cde ...
+
+Re-try / resume
+===============
+
+* Queue (or serialize/persist) inputs that failed to retry from a given point later.
+* How do we handle code updates?
+
+
