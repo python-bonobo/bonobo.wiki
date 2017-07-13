@@ -2,6 +2,15 @@ There will be a Bonobo sprint on Saturday.
 
 Here are a few things you can do here, and I'll be available for help and assistance.
 
+Ressources for the sprint
+=========================
+
+* Homepage: https://www.bonobo-project.org/
+* Documentation: http://docs.bonobo-project.org/
+* Repositories: https://github.com/python-bonobo/bonobo 
+* Slack: https://bonobo-slack.herokuapp.com/
+* Release mailing list: http://eepurl.com/cLG1AH
+
 What can you work on
 ====================
 
