@@ -19,7 +19,7 @@ First, anybody, any level is welcome. Don't think you do not have enough experie
 First steps
 :::::::::::
 
-Learning bonobo takes less than 1 hour, and it's a very good opportunity to make contributions to the first steps documentation. There must be typos here, minor errors, maybe completely erroneous things (I hope not!). Let's go together through the tutorials and fix whatever is unclear or erroneous. Also, if you think there are missing parts, feel free to add!
+Learning bonobo should take much less than 1 hour (and I'll help!). It's a very good opportunity to make contributions to the first steps documentation. There must be typos here, minor errors, maybe completely erroneous things (I hope not!). Let's go together through the tutorials and fix whatever is unclear or erroneous. Also, if you think there are missing parts, feel free to add!
 
 Tutorial: http://docs.bonobo-project.org/en/latest/tutorial/index.html
 
