@@ -40,10 +40,12 @@ Pointers
 * Next milestone features and bugs (not everything will get implemented for 0.5, but that can be considered as the "ready" flag): https://github.com/python-bonobo/bonobo/milestone/8
 * Feature requests and idea discussed here and there: https://github.com/python-bonobo/bonobo/wiki/Feature-Requests-and-Ideas
 
-Miscellaneous
-:::::::::::::
+Other topics
+::::::::::::
 
 Code is not the only thing important. Actually, it may be the least important of the important things. Helping with documentation, presentation, explaining, spotting mistakes, etc. is of very high value.
+
+You can bring some topics that we did not layout yet, that would be usefull for your own use cases, and discuss what can we do together.
 
 Another thing we're not good at (yet) is windows support. Bonobo actually *works* on windows, but console output and ansi escape sequences don't. If someone with the relevant material want to have a look, would be awesome!
 
