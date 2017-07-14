@@ -21,6 +21,8 @@ First steps
 
 Learning bonobo takes less than 1 hour, and it's a very good opportunity to make contributions to the first steps documentation. There must be typos here, minor errors, maybe completely erroneous things (I hope not!). Let's go together through the tutorials and fix whatever is unclear or erroneous. Also, if you think there are missing parts, feel free to add!
 
+Tutorial: http://docs.bonobo-project.org/en/latest/tutorial/index.html
+
 Using the library for public or private use cases
 :::::::::::::::::::::::::::::::::::::::::::::::::
 
@@ -31,18 +33,24 @@ Features and bugs
 
 There are a lot of open features and bugs. Some of them are explicitely flagged as "easy" (github tag) to allow easier spotting of good candidates. Feature code and bug fixes should include documentation and tests.
 
+Pointers
+--------
+
+* Features and bugs flagged as "easy": https://github.com/python-bonobo/bonobo/issues?q=is%3Aissue+is%3Aopen+label%3Aeasy
+* Next milestone features and bugs (not everything will get implemented for 0.5, but that can be considered as the "ready" flag): https://github.com/python-bonobo/bonobo/milestone/8
+* Feature requests and idea discussed here and there: https://github.com/python-bonobo/bonobo/wiki/Feature-Requests-and-Ideas
+
 Miscellaneous
 :::::::::::::
 
 Code is not the only thing important. Actually, it may be the least important of the important things. Helping with documentation, presentation, explaining, spotting mistakes, etc. is of very high value.
 
-Ideas, features, bugs, non-code
-===============================
+Another thing we're not good at (yet) is windows support. Bonobo actually *works* on windows, but console output and ansi escape sequences don't. If someone with the relevant material want to have a look, would be awesome!
+
+Ideas
+-----
 
 * Bonobo landing page contains default icons from the template, completely unrelated to what the paragraphs talk about. If a photoshop/sketch/gimp/illustrator/inkscape user wanted to think about it, that'd be great.
-* Feature requests and idea discussed here and there: https://github.com/python-bonobo/bonobo/wiki/Feature-Requests-and-Ideas
-* Features and bugs flagged as "easy": https://github.com/python-bonobo/bonobo/issues?q=is%3Aissue+is%3Aopen+label%3Aeasy
-* Next milestone features and bugs (not everything will get implemented for 0.5, but that can be considered as the "ready" flag): https://github.com/python-bonobo/bonobo/milestone/8
 
 Contribution guide
 ==================
