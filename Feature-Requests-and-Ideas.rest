@@ -30,3 +30,8 @@ Geographic transformations / file formats
 =========================================
 
 * GeoShape, GeoJSON ?
+
+`bonobo convert` CLI
+====================
+
+* As we have XxxReaders and YyyWriters, we could add a `bonobo convert` tool that just reads in a format and write in another.
