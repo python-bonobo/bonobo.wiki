@@ -10,6 +10,8 @@ To install the bleeding edge "develop" version, you can run:
 
 To work on the source code, it's better to clone the repository and use an editable package:
 
+.. code-block:: shell-session
+
     $ git clone git@github.com:python-bonobo/bonobo.git
     $ pip install --editable bonobo
 
