@@ -24,7 +24,7 @@ To work on the source code, it's better to clone the repository and use an edita
 
 .. code-block:: shell-session
 
-    $ git clone git@github.com:python-bonobo/bonobo.git
+    $ git clone git@github.com:python-bonobo/bonobo.git --branch develop
     $ pip install --editable bonobo
 
 What can you work on
