@@ -30,6 +30,7 @@ Geographic transformations / file formats
 =========================================
 
 * GeoShape, GeoJSON ?
+* There is no real open source tool to convert different geographical formats together, so that would be a great use case.
 
 `bonobo convert` CLI
 ====================
