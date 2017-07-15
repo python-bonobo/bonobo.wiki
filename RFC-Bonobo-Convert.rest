@@ -1,0 +1,22 @@
+This is a proposal to be able to run simple file to file transformations directly from the console.
+
+Use cases
+=========
+
+* Convert one format to another
+* Convert encoding (with or without format change)
+* Convert one format to the same format with different options
+* Download a file and write in another format
+* Read a file and post in another format to http
+
+Proposal
+========
+
+.. code-block:: shell-session
+
+    bonobo convert test.csv test.json -r csv -w json
+    bonobo convert test.txt test.dat --reader=csv --writer=json
+    bonobo convert https://httpbin.org/xml test.json -r xml
+    bonobo convert https://httpbin.org/xml test.json -r xml -o encoding=utf-8 -wo
+
+
