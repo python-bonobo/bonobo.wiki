@@ -2,6 +2,18 @@ There will be a Bonobo sprint on Saturday.
 
 Here are a few things you can do here, and I'll be available for introduction, help, routing, assistance, ... anything (related... or not).
 
+Ressources for the sprint
+=========================
+
+* Homepage: https://www.bonobo-project.org/
+* Documentation: http://docs.bonobo-project.org/
+* Repositories: https://github.com/python-bonobo/bonobo 
+* Slack: https://bonobo-slack.herokuapp.com/
+* Release mailing list: http://eepurl.com/cLG1AH
+
+Bleeding edge install
+=====================
+
 To install the bleeding edge "develop" version, you can run:
 
 .. code-block:: shell-session
@@ -14,15 +26,6 @@ To work on the source code, it's better to clone the repository and use an edita
 
     $ git clone git@github.com:python-bonobo/bonobo.git
     $ pip install --editable bonobo
-
-Ressources for the sprint
-=========================
-
-* Homepage: https://www.bonobo-project.org/
-* Documentation: http://docs.bonobo-project.org/
-* Repositories: https://github.com/python-bonobo/bonobo 
-* Slack: https://bonobo-slack.herokuapp.com/
-* Release mailing list: http://eepurl.com/cLG1AH
 
 What can you work on
 ====================
