@@ -74,3 +74,12 @@ Contribution guide
 ==================
 
 http://docs.bonobo-project.org/en/latest/contribute/index.html
+
+Participants
+============
+
+* @Parthiv20
+* @alekzvik
+* @alexmach77
+* @vit-
+* @carloca
