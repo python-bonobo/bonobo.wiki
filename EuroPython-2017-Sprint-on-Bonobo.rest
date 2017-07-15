@@ -2,6 +2,12 @@ There will be a Bonobo sprint on Saturday.
 
 Here are a few things you can do here, and I'll be available for introduction, help, routing, assistance, ... anything (related... or not).
 
+To install the bleeding edge "develop" version, you can run:
+
+.. code-block:: shell-session
+
+    $ pip install -e git+https://github.com/python-bonobo/bonobo@develop#egg=bonobo
+
 Ressources for the sprint
 =========================
 
