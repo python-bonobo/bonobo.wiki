@@ -9,14 +9,33 @@ Use cases
 * Download a file and write in another format
 * Read a file and post in another format to http
 
+Rationale
+=========
+
+There is no point to write a transformation file to do the simplest work, it's very often needed and all the tools to do it are already available in bonobo. It would enable to add a lot of use cases for bonobo, like use it within bash scripts, etc. and it also provide a very nice way to make it useful for people who just want conversion, even if they do not know python and/or do not want to write python.
+
+Special highlight from different persons working with geographical data: there are no good open source tools to convert between the various GIS file formats (kml, shapefiles, geojson, ...), bonobo can have a niche use case here.
+
 Proposal
 ========
+
+1. Convert one format to another, from local filesystem, from http, or from another readable storage source (s3...). The format can be either specified explicitely, or guessed from the file mime type, using mimetypes module from stdlib.
 
 .. code-block:: shell-session
 
     bonobo convert test.csv test.json -r csv -w json
     bonobo convert test.txt test.dat --reader=csv --writer=json
     bonobo convert https://httpbin.org/xml test.json -r xml
-    bonobo convert https://httpbin.org/xml test.json -r xml -o encoding=utf-8 -wo
 
+2. Override default options from the readers/writers?
+
+.. code-block:: shell-session
+
+    bonobo convert https://httpbin.org/xml test.json -r xml --option encoding=utf-8 --reader-option foo=bar
+
+How should the various arguments be called? "option", "reader-option" and "writer-option" looks good for the long form, maybe argparse supports multiple letters shortform, and then -o/-wo/-ro can be ok. Ohterwise, I suggest -O, -W, -R uppercase makes it look more consistent.
+
+3. Add transformation?
+
+Once the transformation factory feature is done, we can think of a DSL to configure simple transformations from command line (something that looks like jq command line tool?). 
 
