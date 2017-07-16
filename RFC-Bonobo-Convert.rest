@@ -39,3 +39,7 @@ How should the various arguments be called? "option", "reader-option" and "write
 
 Once the transformation factory feature is done, we can think of a DSL to configure simple transformations from command line (something that looks like jq command line tool?). 
 
+Work in progress
+================
+
+* https://github.com/hartym/bonobo/tree/dev_convert
