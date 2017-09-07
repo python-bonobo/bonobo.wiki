@@ -7,23 +7,28 @@ If you have a bash like shell, you can override variables in the shell.
 
     FOO=bar bonobo run ...
 
-Overriding with arguments (suggestion)
+Overriding with arguments (__future__)
 ======================================
 
-Not implemented yet.
+_Not implemented yet._
 
 Some shells apparently make it harder to override env from the command line. Let's allow a flag to do that in a shell-agnostic way.
 
     bonobo run -e FOO=bar ...
 
-Environment file
-================
+Environment file  (__future__)
+==============================
 
-Not implemented yet.
+_Not implemented yet._
 
 .env file should be possible
 
-Resolution order
-================
+Resolution order (__future__)
+=============================
 
 args, shell, .env, default ??
+
+Documentation
+=============
+
+This needs a complete documentation.
