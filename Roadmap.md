@@ -82,3 +82,7 @@ Cases that CW Andrews pointed
 How to "run(checkifnew,shouldexit,...actual processing...)"
 
 For example: compare datetimes of two  files and return a Boolean for whether or not the second is newer than the first. Then you could have a should exit block which would gracefully exit if it receives a false, then one which takes a str and returns a str with certain characters replaced or removed.
+
+## Documentation bits
+
+The behaviour is “bonobo run” look for a graph instance in your file, and sets __name__ to something which is not __main__. So it takes this graph and run it. If you use inspect, same thing. Looks for the graph and generates .dot. The __main__ section is not required, but useful if you want to be able to run it using “raw” python interpreter.
