@@ -74,3 +74,11 @@ Can we interrupt, serialize, resume, step-debug a transformation graph?
 ## Configuration
 
 Configurables should support positional arguments, and stdlib classes that have required, obvious kwargs should use it for those.
+
+## Stream Processing vs Control Flow
+
+Cases that CW Andrews pointed
+
+How to "run(checkifnew,shouldexit,...actual processing...)"
+
+For example: compare datetimes of two  files and return a Boolean for whether or not the second is newer than the first. Then you could have a should exit block which would gracefully exit if it receives a false, then one which takes a str and returns a str with certain characters replaced or removed.
