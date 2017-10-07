@@ -1,1 +1,0 @@
-Released: https://www.bonobo-project.org/post/bonobo-release-0-4
