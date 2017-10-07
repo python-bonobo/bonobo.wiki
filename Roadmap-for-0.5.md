@@ -1,8 +1,8 @@
-Changelog for future 0.5 version (not yet started).
+Roadmap for future 0.5 version (released, announcement to be sent).
 
 [Project changelog](http://docs.bonobo-project.org/en/latest/changelog.html) - [Issues](https://github.com/python-bonobo/bonobo/milestone/8)
 
-# 0.5 (future)
+# 0.5 (master)
 
 ## New features
 
