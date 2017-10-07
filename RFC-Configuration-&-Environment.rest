@@ -12,6 +12,19 @@ ETL jobs needs to be parametrizable by the end user.
 Environment variables
 =====================
 
+Runtime configuration should be done using environment variables.
+
+In the future (0.7+), there may be a way to add validation, but not for now.
+
+Order of priority should be, from lower to higher (higher wins, if set):
+
+* default values
+* --default-env-file values
+* --default-env values
+* system environment values
+* --env-file values
+* --env values
+
 Way to go for runtime configuration.
 
 Reading a value from environment is done using the standard `os.getenv("VARNAME", default_value)`.
@@ -46,8 +59,8 @@ If you have a bash like shell, you can override variables in the shell.
 
     FOO=bar bonobo run ...
 
-Overriding with arguments (__future__)
-======================================
+Overriding with arguments
+=========================
 
 Some shells apparently make it harder to override env from the command line. Let's allow a flag to do that in a shell-agnostic way.
 
