@@ -23,6 +23,7 @@ Roadmap (then changelog) for future 0.6 version (develop).
 
 * Define recipe for each target fields? aka TF(foo=lambda..., bar=lambda...)
 * Documentation, guide, api stab.
+* Schematizer ? Maybe it should be third party.
 
 ## Internals
 
