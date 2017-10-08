@@ -29,6 +29,7 @@ Order of priority should be, from lower to higher (higher wins, if set):
     * `os.getenv("VARNAME", default_value)`
 2. `--default-env-file` values **Not yet implemented**
     * Specify file to read default env values from. Each env var in the file is used *if* the var isn't already a  corresponding value set at the system environment (system environment vars **not** overwritten).
+    * If `--default-env-file` not passed *but* '.env' file exists in working directory then '.env' **will** be used as the default-env-file.
 3. `--default-env` values **Not yet implemented**
     * Works like #2 but the default `NAME=var` are passed individually, with one key=value pair for each `--default-env` flag rather than gathered from a specified file.
 4. system environment values
