@@ -1,6 +1,7 @@
 :Subject: Command line converter from one format to another
 :Author: Romain Dorgueil
-:Created: Sun Jul 16 22:24:47 2017 +0200
+:Created: Jul 16, 2017
+:Updated: Oct 8, 2017
 :Target: 0.5
 :Status: Minimal feature released (0.5), improvements in progress (0.6)
 
