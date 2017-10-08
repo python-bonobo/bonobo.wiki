@@ -1,4 +1,3 @@
 * [[Roadmap]]
 * [[Roadmap for 0.6]] (future version, a.k.a `develop` branch)
 * [[Roadmap for 0.5]] (current version, a.k.a `master` branch)
-* [[Roadmap for 0.4]] (old, please upgrade)
