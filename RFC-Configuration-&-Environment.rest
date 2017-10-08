@@ -1,4 +1,11 @@
-:Last-Modified: 7 oct 2017
+:Subject: Configuration & Environment
+:Author: CW Andrews
+:Created: Sep 7, 2017
+:Modified: Oct 7, 2017
+:Target: 0.5
+:Status: First bits released, draft needs cleanup.
+
+**THIS IS A DRAFT**
 
 TL;DR
 =====
