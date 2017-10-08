@@ -27,6 +27,7 @@ Order of priority should be, from lower to higher (higher wins, if set):
 
 1. default values
     * `os.getenv("VARNAME", default_value)`
+    * The user/writer/creator of the graph is responsible for setting these. 
 2. `--default-env-file` values **Not yet implemented**
     * Specify file to read default env values from. Each env var in the file is used *if* the var isn't already a  corresponding value set at the system environment (system environment vars **not** overwritten).
     * If `--default-env-file` not passed *but* '.env' file exists in working directory then '.env' **will** be used as the default-env-file.
