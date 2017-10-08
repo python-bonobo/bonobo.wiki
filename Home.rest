@@ -7,7 +7,7 @@ Bonobo ETL
 Requests for Comments
 :::::::::::::::::::::
 
-* [[RFC Bonobo Convert]]
+* [[[RFC] CLI Converter]]
 * [[RFC Configuration & Environment]]
 * [[RFC Features]]
 * [[RFC Graph API]]
