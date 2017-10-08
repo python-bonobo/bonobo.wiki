@@ -1,5 +1,5 @@
 :Subject: Configuration & Environment
-:Author: CW Andrews
+:Author: CW Andrews & R. Dorgueil
 :Created: Sep 7, 2017
 :Modified: Oct 7, 2017
 :Target: 0.5
