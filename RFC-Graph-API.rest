@@ -1,3 +1,10 @@
+:Subject: Graph API
+:Authors: Michael Copeland, Romain Dorgueil
+:Created: May 25, 2017
+:Modified: Jul 6 2017
+:Target: 1.0
+:Status: Draft
+
 *The purpose of this page is to generate ideas around the implementation of the Graph API.  Comments are welcome!*
 
 Comments:
