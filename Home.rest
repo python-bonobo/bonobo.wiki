@@ -9,7 +9,7 @@ Requests for Comments
 
 * [[[RFC] CLI Converter]]
 * [[[RFC] Configuration & Environment]]
-* [[RFC Graph API]]
+* [[[RFC] Graph API]]
 * [[RFC Transformation Factory]]
 * [[[RFC] Transformation Features]]
 
