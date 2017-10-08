@@ -1,3 +1,12 @@
+:Subject: Transformation features
+:Authors: R. Dorgueil
+:Created: Oct 3, 2017
+:Modified: Oct 8, 2017
+:Target: 0.6? 0.7?
+:Status: DRAFT
+
+**This is a DRAFT**
+
 Behaviors
 =========
 
