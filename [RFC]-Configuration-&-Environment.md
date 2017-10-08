@@ -25,39 +25,23 @@ In the future (0.7+), there may be a way to add validation, but not for now.
 
 Order of priority should be, from lower to higher (higher wins, if set):
 
-* default values
-* --default-env-file values
-* --default-env values
-* system environment values
-* --env-file values
-* --env values
+1. default values
+    * `os.getenv("VARNAME", default_value)`
+2. `--default-env-file` values **Not yet implemented**
+    * Specify file to read default env values from. Each env var in the file is used *if* the var isn't already a  corresponding value set at the system environment (system environment vars **not** overwritten).
+3. `--default-env` values **Not yet implemented**
+    * Works like #2 but the default `NAME=var` are passed individually, with one key=value pair for each `--default-env` flag rather than gathered from a specified file.
+4. system environment values
+    * Env vars already set at the system level. It is worth noting that passed env vars via `NAME=value bonobo run ...` falls here in the order of priority.
+5. `--env-file` values **Not yet implemented**
+    * Env vars specified here are set like those in #2 albeit that these values have priority over those set at the system level.
+6. `--env` values
+    * Env vars set using the `--env / -e` flag work like #3 but take priority over all other env vars.
 
-Way to go for runtime configuration.
-
-Reading a value from environment is done using the standard `os.getenv("VARNAME", default_value)`.
-
-There is no way to "validate" those options yet, not sure about whether it's needed so for now, let's do nothing.
-
-Resolution order
-================
-
-:Target-Version: 0.6?
-
-First found used. 
-
-Although we agree that the actual variables used would move from most-specific (execution instance) >>> most-general (system environment) I think that the wording here needs to be re-thought as technically it is the opposite of how it works. At the same time, I will need to think about how we could say it simply without confusing the user/reader (of the documentation) while still being technically correct.
-
-1. `--env FOO=bar`
-2. `--env-file` _OR_ .env (then in order of appearance if more than one `--env-file`) 
-
-In my mind, anytime an argument/option is passed from the command line it should be the one used as this is the most specific, being on a per-execution basis. For example, if the .env file has a FORCE=false but there is a different configuration to use when forcing a job (maybe ignoring whether or not there is a new file and reprocessing something anyway). The more I think about it I think that .env file should be used but if --env-file is passed then it will be used instead. In other words, --env-file and .env would be mutually exclusive.
-
-3. system environment
-4. default value (`os.getenv(..., default)`)
-
-Maybe let's act like docker and not use system environment unless one says `--env SYSVAR`.
-
-I am not totally sure about this _but_ if we end-up doing this then we need a way to set it in the .env / environment files (in my opinion). Ideally, if users are worried about isolation to that extent why not just have them use bonobo-docker?
+### Notes 
+* Way to go for runtime configuration.
+* Reading a value from environment is done using the standard `os.getenv("VARNAME", default_value)`.
+* There is no way to "validate" those options yet, not sure about whether it's needed so for now, let's do nothing.
 
 Overriding from shell
 =====================
@@ -69,9 +53,10 @@ If you have a bash like shell, you can override variables in the shell.
 Overriding with arguments
 =========================
 
-Some shells apparently make it harder to override env from the command line. Let's allow a flag to do that in a shell-agnostic way.
+Some shells apparently make it harder to override env from the command line. Bonobo now includes the `--env / -e` flag to pass vars in a shell-agnostic way. 
 
-    bonobo run -e FOO=bar ...
+* `bonobo run --env FOO=bar ...`
+* `bonobo run -e FOO=bar ...`
 
 Environment file  (__future__)
 ==============================
