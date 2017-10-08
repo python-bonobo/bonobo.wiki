@@ -1,18 +1,25 @@
+:Subject: Command line converter from one format to another
+:Author: Romain Dorgueil
+:Created: Sun Jul 16 22:24:47 2017 +0200
+:Target: 0.5
+:Status: Minimal feature released (0.5), improvements in progress (0.6)
+
+Abstract
+========
+
 This is a proposal to be able to run simple file to file transformations directly from the console.
+
+There is no point to write a transformation file to do the simplest work, it's very often needed and all the tools to do it are already available in bonobo. It would enable to add a lot of use cases for bonobo, like use it within bash scripts, etc. and it also provide a very nice way to make it useful for people who just want conversion, even if they do not know python and/or do not want to write python.
 
 Use cases
 =========
 
-* Convert one format to another
-* Convert encoding (with or without format change)
-* Convert one format to the same format with different options
-* Download a file and write in another format
-* Read a file and post in another format to http
-
-Rationale
-=========
-
-There is no point to write a transformation file to do the simplest work, it's very often needed and all the tools to do it are already available in bonobo. It would enable to add a lot of use cases for bonobo, like use it within bash scripts, etc. and it also provide a very nice way to make it useful for people who just want conversion, even if they do not know python and/or do not want to write python.
+* Convert one format to another (0.5).
+* Convert encoding (with or without format change) (0.6).
+* Convert one format to the same format with different options (0.6).
+* Download a file and write in another format (0.6).
+* Read a file and post in another format to http (0.6?).
+* Geo-related file formats (0.6?).
 
 Special highlight from different persons working with geographical data: there are no good open source tools to convert between the various GIS file formats (kml, shapefiles, geojson, ...), bonobo can have a niche use case here.
 
@@ -43,3 +50,10 @@ Work in progress
 ================
 
 * https://github.com/hartym/bonobo/tree/dev_convert
+
+References
+==========
+
+* https://www.bonobo-project.org/how-to/convert-csv-to-json
+* https://www.bonobo-project.org/how-to/convert-json-to-csv
+* http://docs.bonobo-project.org/en/master/reference/commands.html#bonobo-convert
