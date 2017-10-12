@@ -17,6 +17,7 @@ Examples:
 - Retry (if failure, retry n times before giving up)
 - Timeout (if more than x milliseconds, give up)
 - Parallel (we don't care about FIFO, run n in parallel, FOFO)
+- Map (map an iterable to the same transfomration, for example Map(HttpRead(), urls), eventually parallel (we need to address how it combines with other features).
 - Validate{Input,Output} (firewall/safety)
 - Trace (inject debug/trace infos in output)
 
