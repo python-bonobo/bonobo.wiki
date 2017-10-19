@@ -6,14 +6,16 @@ This wiki is the place to discuss and exchange about the development process of 
 * https://www.bonobo-project.org/
 * http://docs.bonobo-project.org/
 
-Requests for Comments
-:::::::::::::::::::::
+Incoming features and Requests for Comments
+:::::::::::::::::::::::::::::::::::::::::::
 
 * [[[RFC] CLI Converter]]
 * [[[RFC] Configuration & Environment]]
 * [[[RFC] Graph API]]
 * [[[RFC] Transformation Factory]]
 * [[[RFC] Transformation Features]]
+
+* [[[RFC] Plugins Interface & Error handling]]
 
 Roadmap
 :::::::
