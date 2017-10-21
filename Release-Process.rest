@@ -45,7 +45,8 @@ Or from BDK:
 
 .. code-block:: shell-session
 
-    VERSION=`cd bonobo; python setup.py --version` python -m bonobo_docker build --no-cache --version $VERSION --push
+    VERSION=`cd bonobo; python setup.py --version`
+    python -m bonobo_docker build --no-cache --version $VERSION --push
 
 Forth-port maintenance to current development branch:
 
