@@ -15,6 +15,8 @@ Directions
   * first steps should use only one file, with a warning that says that you can't have local imports
   * more advanced steps should guide the user through the journey of creating a python package, OR integrating this file to its own python package.
 
+TLDR: User is told to use __main__ block in its file if he wanna run the transformations. Everything is explicit, and as a "nice random behaviour", all commands work this exact same way.
+
 Changes
 =======
 
