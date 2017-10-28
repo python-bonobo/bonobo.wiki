@@ -3,15 +3,13 @@ Roadmap (then changelog) for future 0.6 version (develop).
 [Project changelog](http://docs.bonobo-project.org/en/latest/changelog.html) - [Issues](https://github.com/python-bonobo/bonobo/milestone/9)
 
 * Fix the packaging mess : [[RFC] Packaging]
-* Plugin API using events
-* Event dispatcher in execution context
+* Plugin API using events and entrypoints.
+* Event dispatcher in execution context.
 * "Flags" in return value (NOT_MODIFIED, APPEND, LOOPBACK, maybe CHANNEL(...)
-* More work on "transformation factory" to make it more useable and document it
-
--> that was moved to own separate project, it is a bad idea to put such experimental code in the main package and we have much more urgent concerns.
 
 * Maybe Retry/Timeout/etc. logic.
 
+* Transformation factory: has been removed and put in a separate project.
 
 # 0.6 (develop)
 
@@ -38,6 +36,6 @@ Roadmap (then changelog) for future 0.6 version (develop).
 
 ## Internals
 
-* Refactoring of IOFORMAT, remove it alltogether?
+* Refactoring of IOFORMAT, remove it alltogether -> yes, done (doc?)
 * Configuration and environment: work with cw-andrews on this topic.
 * Does that make sense to have synchronisation primitives???
