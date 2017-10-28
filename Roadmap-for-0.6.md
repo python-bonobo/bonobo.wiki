@@ -2,7 +2,7 @@ Roadmap (then changelog) for future 0.6 version (develop).
 
 [Project changelog](http://docs.bonobo-project.org/en/latest/changelog.html) - [Issues](https://github.com/python-bonobo/bonobo/milestone/9)
 
-
+* Fix the packaging mess : [[RFC] Packaging]
 * Plugin API using events
 * Event dispatcher in execution context
 * "Flags" in return value (NOT_MODIFIED, APPEND, LOOPBACK, maybe CHANNEL(...)
