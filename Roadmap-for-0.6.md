@@ -2,6 +2,14 @@ Roadmap (then changelog) for future 0.6 version (develop).
 
 [Project changelog](http://docs.bonobo-project.org/en/latest/changelog.html) - [Issues](https://github.com/python-bonobo/bonobo/milestone/9)
 
+
+* Plugin API using events
+* Event dispatcher in execution context
+* "Flags" in return value (NOT_MODIFIED, APPEND, LOOPBACK, maybe CHANNEL(...)
+* More work on "transformation factory" to make it more useable and document it
+* Maybe Retry/Timeout/etc. logic.
+
+
 # 0.6 (develop)
 
 ## Error handling
