@@ -54,7 +54,7 @@ Features and bugs
 There are a lot of open features and bugs. Some of them are explicitely flagged as "easy" (github tag) to allow easier spotting of good candidates. Feature code and bug fixes should include documentation and tests.
 
 * Features and bugs flagged as "easy": https://github.com/python-bonobo/bonobo/issues?q=is%3Aissue+is%3Aopen+label%3Aeasy
-* Next milestone features and bugs (not everything will get implemented for 0.5, but that can be considered as the "ready" flag): https://github.com/python-bonobo/bonobo/milestone/9
+* Next milestone features and bugs (not everything will get implemented for 0.6, but that can be considered as the "ready" flag): https://github.com/python-bonobo/bonobo/milestone/9
 * Feature requests and idea discussed here and there: https://github.com/python-bonobo/bonobo/wiki/Feature-Requests-and-Ideas
 
 Other topics
