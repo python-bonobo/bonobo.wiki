@@ -14,6 +14,7 @@ Incoming features and Requests for Comments
 * [[[RFC] Graph API]]
 * [[[RFC] Transformation Factory]]
 * [[[RFC] Transformation Features]]
+* [[[RFC] Packaging]]
 
 * [[[RFC] Plugins Interface & Error handling]]
 
