@@ -7,6 +7,9 @@ Roadmap (then changelog) for future 0.6 version (develop).
 * Event dispatcher in execution context
 * "Flags" in return value (NOT_MODIFIED, APPEND, LOOPBACK, maybe CHANNEL(...)
 * More work on "transformation factory" to make it more useable and document it
+
+-> that was moved to own separate project, it is a bad idea to put such experimental code in the main package and we have much more urgent concerns.
+
 * Maybe Retry/Timeout/etc. logic.
 
 
