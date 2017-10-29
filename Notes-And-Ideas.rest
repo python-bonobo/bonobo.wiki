@@ -1,0 +1,35 @@
+
+Miscellaneous to-dos
+====================
+
+* Update contribution guide.
+
+  First entry point should be "tools overview", so that everyone knows what communication channels exist, and why each channel/tool is there.
+
+  * Github repository: the codebase (master branch is for current stable and
+    maintenance (bugfix only), while develop can bring new features while
+    trying as much as humanly possible to keep backward compatibility.)
+  * Github wiki: all development related discussions, including RFCs for
+    structured discussions about a topic. Everybody is welcome to modify a RFC,
+    as long as it is respectful of others opinions and not to impose one's
+    view. In case of disputes over a decision, project lead will arbitrate.
+  * Github issues (may be replaced in the future) contains all bugs and feature
+    requests.
+  * Documentation lives both in source code and on readthedocs. One should
+    update the documentation in the branch that matches his change.
+  * Slack is used for real time communication. Help requests, discussions, etc.
+    should go in the #general channel. If a discussion is too big and generates
+    too much output about a given topic, it's ok to create a specific channel
+    for the topic.
+
+  A list of "starting points" should be given here (for users, for first time
+  contributors, etc).
+
+* Re-create a clean roadmap in this wiki.
+* Update the sprints pages in the wiki.
+* Update the wiki index.
+* Move execution default and recommendation to python __main__, which is the
+  standard for python users.
+* Automate the release process and add -dev version in the process (post
+  release, probably).
+

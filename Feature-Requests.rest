@@ -1,7 +1,7 @@
-Batching updates, windows
-=========================
+Batch updates
+=============
 
-* Ability to "group" x lines together then updating in batches.
+* Ability to "group" x lines together then updating (writing) in batches.
 
 Rolling windows
 ===============
@@ -18,7 +18,8 @@ Run GUI (Jupyter?) and Graphviz
 ===============================
 
 * Implement something that renders the graph using graphviz
-* Graphviz view in jupyter could be updated realtime with statistics, to replace the text view
+* Graphviz view in jupyter could be updated realtime with statistics, to
+  replace the text view
 * Graphviz in console (iterm2) using image display in the console
 
 Console tree/graph
@@ -30,9 +31,7 @@ Geographic transformations / file formats
 =========================================
 
 * GeoShape, GeoJSON ?
-* There is no real open source tool to convert different geographical formats together, so that would be a great use case.
+* According to geographer pythonistas met in EP2017/Rimini, there is no real
+  open source tool to convert different geographical formats together, so that
+  would be a great use case.
 
-`bonobo convert` CLI
-====================
-
-* As we have XxxReaders and YyyWriters, we could add a `bonobo convert` tool that just reads in a format and write in another.
