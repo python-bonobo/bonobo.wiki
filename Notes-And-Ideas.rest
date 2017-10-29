@@ -107,6 +107,12 @@ I’d say “drop the __main__ block and use bonobo cli” as the guideline, unl
 
 I note that it’s confusing, so I’ll probably drop all the __main__ blocks from the documentation and add a page about integration in other tools that will be the only reference to bonobo.run(). Thanks for that, never noticed it was confusing.
 
+Misc
+::::
+
+* ContextCurrifier -> ContextStack? Is there any way to use something like contextlib.ExitStack?
+* Default HTTP service using requests? Ability to override, to use custom session, throttler, etc...
+
 Miscellaneous to-dos
 ====================
 

@@ -15,7 +15,6 @@ Incoming features and Requests for Comments
 * [[[RFC] Transformation Factory]]
 * [[[RFC] Transformation Features]]
 * [[[RFC] Packaging]]
-
 * [[[RFC] Plugins Interface & Error handling]]
 
 Roadmap
@@ -23,5 +22,4 @@ Roadmap
 
 * [[Ideas and Notes]]
 * [[Roadmap for 0.6]] (future version, a.k.a `develop` branch)
-* [[Roadmap for 0.5]] (current version, a.k.a `master` branch)
 
