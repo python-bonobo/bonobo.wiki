@@ -1,71 +1,33 @@
-There will be a Bonobo sprint on Saturday.
+The Pycon.DE 2017 Bonobo sprint happened on October 28th, 2017.
 
-Here are a few things you can do here, and I'll be available for introduction, help, routing, assistance, ... anything (related... or not).
+The current stable version at this time was 0.5, and we all worked on the develop branch (incoming 0.6).
 
-Ressources for the sprint
-=========================
+Discussions
+===========
 
-* Homepage: https://www.bonobo-project.org/
-* Documentation: http://docs.bonobo-project.org/
-* Repositories: https://github.com/python-bonobo/bonobo 
-* Slack: https://bonobo-slack.herokuapp.com/
-* Release mailing list: http://eepurl.com/cLG1AH
+There was a big discussion about packaging and making the new user onboarding easier and painless.
 
-Bleeding edge install
-=====================
+For that, a few decision were taken:
 
-To install the bleeding edge "develop" version, you can run:
+* One file -> Package is the way to go
+* Standard is python xxx.py, you can still use bonobo cli if you want, but let's use __main__ blocks by default.
+* Explain that bonobo cli have some advantages
+* bonobo.run will be used as the "entrypoint", and bonobo cli will monkey patch it to use __main__ blocks.
 
-.. code-block:: shell-session
+Graph definition
 
-    $ pip install -e git+https://github.com/python-bonobo/bonobo@develop#egg=bonobo
+.... TODO ....
 
-To work on the source code, it's better to clone the repository and use an editable package:
+Participants
+============
 
-.. code-block:: shell-session
+A big thank you to all participants:
 
-    $ git clone git@github.com:python-bonobo/bonobo.git --branch develop
-    $ pip install --editable bonobo
-
-What can you work on
-====================
-
-First, anybody, any level is welcome.
-
-Don't think you do not have enough experience, that's just plain wrong.
-
-Both very beginners, very experienced python enthusiasts and anyone in between (and even out of python world) are much welcome.
-
-First steps
-:::::::::::
-
-Learning bonobo should take something around 15 to 30 minutes (and I'll help!). It's a very good opportunity to make contributions to the first steps documentation. There must be typos here, minor errors, maybe completely erroneous things (I hope not!). Let's go together through the tutorials and fix whatever is unclear or erroneous. Also, if you think there are missing parts, feel free to add!
-
-Tutorial: http://docs.bonobo-project.org/en/master/tutorial/index.html
-
-Using the library for public or private use cases
-:::::::::::::::::::::::::::::::::::::::::::::::::
-
-Best way to learn, after the first steps, is to actually try out and implement something. There are a lot of learnings to take from various people using the lib, please ask for assistance on anything, it will help building the best ETL for modern python!
-
-Features and bugs
-:::::::::::::::::
-
-There are a lot of open features and bugs. Some of them are explicitely flagged as "easy" (github tag) to allow easier spotting of good candidates. Feature code and bug fixes should include documentation and tests.
-
-* Features and bugs flagged as "easy": https://github.com/python-bonobo/bonobo/issues?q=is%3Aissue+is%3Aopen+label%3Aeasy
-* Next milestone features and bugs (not everything will get implemented for 0.6, but that can be considered as the "ready" flag): https://github.com/python-bonobo/bonobo/milestone/9
-* Feature requests and idea discussed here and there: https://github.com/python-bonobo/bonobo/wiki/Feature-Requests-and-Ideas
-
-Other topics
-::::::::::::
-
-Code is not the only thing important. Actually, it may be the least important of the important things. Helping with documentation, presentation, explaining, spotting mistakes, etc. is of very high value.
-
-You can bring some topics that we did not layout yet, that would be usefull for your own use cases, and discuss what can we do together.
-
-Contribution guide
-==================
-
-http://docs.bonobo-project.org/en/latest/contribute/index.html
+* Jassin Roderigo
+* Kai Krajewski
+* Maik Röder
+* Michael Penkov
+* Peter Uebele
+* Stefan Zimmermann
+* *(forgot a name? sorry for that and please add yourself!)*
 
