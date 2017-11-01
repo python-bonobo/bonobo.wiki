@@ -21,5 +21,7 @@ Roadmap
 :::::::
 
 * [[Notes and Ideas]]
-* [[Roadmap for 0.6]] (future version, a.k.a `develop` branch)
+* [[Roadmap 0.6]] (develop branch)
+* [[Roadmap 0.7]] (not started)
+
 
