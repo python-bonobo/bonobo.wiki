@@ -1,0 +1,6 @@
+- encoding
+- output_type
+- output_fields
+- input_type ?
+- input_fields ?
+- limit / offset ?
