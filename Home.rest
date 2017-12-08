@@ -17,6 +17,10 @@ Incoming features and Requests for Comments
 * [[[RFC] Packaging]]
 * [[[RFC] Plugins Interface & Error handling]]
 
+* [[[RFC] Dataflow Testing & Assertions]]
+* [[[RFC] Web UI & Endpoints]]
+
+
 Roadmap
 :::::::
 
