@@ -26,3 +26,46 @@ Special Bags
 
 - Loopback (inject this result into myself, recursion-like)
 
+Parallel
+========
+
+Bonobo is running all nodes in parallel using the current execution strategy, which means that no node will block another node, but for one given node, it uses a first-in-first-out, one at a time, execution strategy.
+
+This is often the desired behaviour, but for a few cases, this is not necessary and even not wanted.
+
+Example cases includes everything where the FIFO property is not required per-se, and where the amount of time necessary to process something is quite dependant on a non-local resource (http request, flakky webservice, humans, ...).
+
+Proposed implementation
+:::::::::::::::::::::::
+
+I propose we use coroutines and event loops for this feature.
+
+For the user, it could make the code look like that (pseudocode):
+
+.. code-block:: python
+
+    @use('http')
+    @set_max_concurrency(4)
+    async def query_user_api(http, uid):
+        yield await http.get(URL + '?uid=' + str(uid))
+
+    def handle_response(resp):
+        return json_from_response(resp)
+
+    def get_graph():
+        return bonobo.Graph(
+            query_user_api,
+            handle_response
+        )
+
+    if __name__ == '__main__':
+        bonobo.run(get_graph())
+
+On bonobo side, that would mean that the node execution context would handle coroutines differently.
+Each coroutine-based node execution context would build an event loop (not a global one, one which is local to
+the node execution context) and execute the underlying node implementation (aka the coroutine user provided)
+using futures, within the event loop.
+
+The result would be put on the output queue "FOFO" (first-out, first-out), once out of asyncio world.
+
+
