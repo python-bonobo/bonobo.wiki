@@ -68,4 +68,21 @@ using futures, within the event loop.
 
 The result would be put on the output queue "FOFO" (first-out, first-out), once out of asyncio world.
 
+Generalization
+::::::::::::::
+
+Once this exist, it's also possible to generalize this using a `concurent.futures` executor and a `Parallel` decorator.
+
+User would be able to make non-FIFO anything using the following syntax:
+
+.. code-block:: python
+
+    @use('http')
+    def query_user_api_sync(http, uid):
+        yield http.get(URL + '?uid=' + str(uid))
+
+    query_user_api_async = Parallel(query_user_api_sync, max_concurrency=4)
+
+Parallel decorator would wrap the inner execution in a thread or any parallel execution mechanism (which one and how it is chosen, along with who's responsible to provide it and whether or not it should be the same as the one used by the current execution strategy is yet to be determined) and return a coroutine-based version of the same code, so the previous described mechanism can take control and use the event loop like with an user defined coroutine.
+
 
