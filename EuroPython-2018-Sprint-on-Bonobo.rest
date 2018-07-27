@@ -4,7 +4,9 @@
 
 **This document is not yet ready.**
 
-Here are a few things you can do here, and I'll be available for introduction, help, routing, assistance, ... anything (related... or not).
+Whatever your background and experience is, you are very welcome. If you want to discover the library, want to bring your opinions on how this can be useful in *name your job*, help with improving the documentation with a new regard, want to dive in the code and propose patches, help refining how we present the toolkit, ... or anything else aiming at getting the tool known and easy to use, feel free to join us!
+
+I (Romain) will be available for introduction, help, routing, assistance, ... anything. Ask anything, I firmly believe that there is no such thing as a stupid question.
 
 Ressources for the sprint
 =========================
