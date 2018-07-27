@@ -8,6 +8,63 @@ Whatever your background and experience is, you are very welcome. If you want to
 
 I (Romain) will be available for introduction, help, routing, assistance, ... anything. Ask anything, I firmly believe that there is no such thing as a stupid question.
 
+Epics
+=====
+
+Documentation
+:::::::::::::
+
+* Better onboarding.
+* Better API reference.
+* Document the internal mechanisms (bags, queues, strategies ...)
+* Better docs about sqlalchemy.
+
+Current issues / bugs
+:::::::::::::::::::::
+
+todo add links to issues
+
+Next: better errors
+:::::::::::::::::::
+
+Next: better separation of concerns
+:::::::::::::::::::::::::::::::::::
+
+Next: coercion and casts
+::::::::::::::::::::::::
+
+Next: less decorators and better config inheritance
+:::::::::::::::::::::::::::::::::::::::::::::::::::
+
+Next: basic tools (aggregates, etc.)
+::::::::::::::::::::::::::::::::::::
+
+Next: new formats (geo, xml, ...)
+:::::::::::::::::::::::::::::::::
+
+Next: subprocess strategy
+:::::::::::::::::::::::::
+
+Next: dask strategy
+:::::::::::::::::::
+
+DevXP: status tree in console
+:::::::::::::::::::::::::::::
+
+DevXP: jupyterlab
+:::::::::::::::::
+
+DevXP: standard options
+:::::::::::::::::::::::
+
+name, filter, fields
+
+DevXP: profiling
+::::::::::::::::
+
+Next: Wrapping node or graphs
+:::::::::::::::::::::::::::::
+
 Ressources for the sprint
 =========================
 
