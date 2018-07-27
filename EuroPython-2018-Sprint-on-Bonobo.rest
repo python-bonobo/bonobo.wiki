@@ -8,6 +8,14 @@ Whatever your background and experience is, you are very welcome. If you want to
 
 I (Romain) will be available for introduction, help, routing, assistance, ... anything. Ask anything, I firmly believe that there is no such thing as a stupid question.
 
+Before you start
+================
+
+* Say hi, introduce yourself.
+* Join #sprint on Slack (https://bonobo-slack.herokuapp.com/).
+* Add your name to the bottom of the page.
+* Install the develop version (TODO add direct link)
+
 Epics
 =====
 
