@@ -118,7 +118,7 @@ Best way to learn, after the first steps, is to actually try out and implement s
 Features and bugs
 :::::::::::::::::
 
-There are a lot of open features and bugs. Some of them are explicitely flagged as "easy" (github tag) to allow easier spotting of good candidates. Feature code and bug fixes should include documentation and tests.
+There are a lot of open features and bugs. Some of them are explicitly flagged as "easy" (github tag) to allow easier spotting of good candidates. Feature code and bug fixes should include documentation and tests.
 
 Contribution guide
 ==================
@@ -127,5 +127,5 @@ http://docs.bonobo-project.org/en/latest/contribute/index.html
 
 Participants
 ============
-
+* @oagbaneje
 * (your handle here)
