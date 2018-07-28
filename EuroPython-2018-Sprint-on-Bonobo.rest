@@ -4,9 +4,9 @@
 
 **This document is not yet ready.**
 
-Whatever your background and experience is, you are very welcome. If you want to discover the library, want to bring your opinions on how this can be useful in *name your job*, help with improving the documentation with a new regard, want to dive in the code and propose patches, help refining how we present the toolkit, ... or anything else aiming at getting the tool known and easy to use, feel free to join us!
+Whatever your background and experience is, you are very welcome. If you want to discover the library, want to bring your opinions on how this can be useful in *name your job*, help with improving the documentation with a new regard, want to dive in the code and propose patches, help refining how we present the toolkit, ... or anything else aiming at getting the tool better known and easier to use, feel free to join us!
 
-I (Romain) will be available for introduction, help, routing, assistance, ... anything. Ask anything, I firmly believe that there is no such thing as a stupid question.
+I (Romain) will be available for introduction, help, routing, assistance, ... Ask me anything, I firmly believe that there is no such thing as a stupid question.
 
 Before you start
 ================
@@ -19,6 +19,8 @@ Before you start
 Epics
 =====
 
+Those are ideas you can pick to work on something. It is not a definitive an exhaustive list, feel free to propose something else. If you start working on something, announce it to other participant by adding your handle on this page next to the topic, and in Slack. This will allow multiple persons interested by the same topic to work together, and also ease getting help.
+
 Documentation
 :::::::::::::
 
@@ -30,19 +32,31 @@ Documentation
 Current issues / bugs
 :::::::::::::::::::::
 
-todo add links to issues
+* https://github.com/python-bonobo/bonobo/issues
 
-Next: better errors
+Next: Better errors
 :::::::::::::::::::
 
-Next: better separation of concerns
+* A lot of errors are a bit cryptic for now. Especially the ones related to input format and prototype mismatching calls.
+
+Next: Better separation of concerns
 :::::::::::::::::::::::::::::::::::
+
+* We need to have the Queue implementation chosen by the Exectution Strategy, to allow more execution strategies (like asyncio, subprocess, dask ...)
 
 Next: coercion and casts
 ::::::::::::::::::::::::
 
+* We need to rework how bonobo decide if an output is compatible with the next input. Type equality is too strict and cause a lot of trouble to users.
+
 Next: less decorators and better config inheritance
 :::::::::::::::::::::::::::::::::::::::::::::::::::
+
+* What decorators can we remove? Especially thinking about the use_context, use_raw_input decorators.
+* If we can't remove them, how can we make them better? We should not need to add them again in subclasses (or should we?). Decorators should work the same for CBT (class based transformations) and FBT (function based transformations).
+* Can we optionally use type annotations for this purpose? Maybe "def xyz(context: NodeExecutionContext)" should be enough to ask for the context as a dependency?
+* Can we optionally use type annotations for service injection? Maybe "def xyz(..., foo: ServiceReference('some_foo')" can be more explicit?
+* Rework the Configurable inheritance mechanism (defaults? delete one?)
 
 Next: basic tools (aggregates, etc.)
 ::::::::::::::::::::::::::::::::::::
