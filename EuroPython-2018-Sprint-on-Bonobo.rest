@@ -1,4 +1,4 @@
-:Status: Draft / Work in Progress
+:Status: Sprint In Progress!
 :Date: 28/29 July 2018
 :Location: EICC Edinburgh / #sprint on slack
 
