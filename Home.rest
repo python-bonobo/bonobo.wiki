@@ -1,6 +1,8 @@
 Bonobo ETL
 ==========
 
+Sprint in Progress: [[EuroPython 2018 Sprint on Bonobo]]
+
 This wiki is the place to discuss and exchange about the development process of Bonobo. Documentation and usage should go either to the website, the sphinx documentation or both:
 
 * https://www.bonobo-project.org/
