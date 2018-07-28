@@ -140,4 +140,5 @@ http://docs.bonobo-project.org/en/latest/contribute/index.html
 Participants
 ============
 * @oagbaneje
+* @maklori
 * (your handle here)
