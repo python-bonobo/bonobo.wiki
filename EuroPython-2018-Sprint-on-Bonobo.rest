@@ -2,8 +2,6 @@
 :Date: 28/29 July 2018
 :Location: EICC Edinburgh / #sprint on slack
 
-**This document is not yet ready.**
-
 Whatever your background and experience is, you are very welcome. If you want to discover the library, want to bring your opinions on how this can be useful in *name your job*, help with improving the documentation with a new regard, want to dive in the code and propose patches, help refining how we present the toolkit, ... or anything else aiming at getting the tool better known and easier to use, feel free to join us!
 
 I (Romain) will be available for introduction, help, routing, assistance, ... Ask me anything, I firmly believe that there is no such thing as a stupid question.
