@@ -39,6 +39,13 @@ To work on the source code, it's better to clone the repository and use an edita
     $ git clone git@github.com:python-bonobo/bonobo.git --branch develop
     $ pip install --editable bonobo
 
+If you don't have github credentials setup, you can use HTTPS:
+
+.. code-block:: shell-session
+
+    $ git clone https://github.com/python-bonobo/bonobo.git --branch develop
+    $ pip install --editable bonobo
+
 What can you work on
 ====================
 
