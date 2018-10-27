@@ -30,7 +30,7 @@ To install the bleeding edge "develop" version, you can run:
 
 .. code-block:: shell-session
 
-    $ pip install -e git+https://github.com/python-bonobo/bonobo@develop#egg=bonobo
+    $ pip install -U -e git+https://github.com/python-bonobo/bonobo@develop#egg=bonobo
 
 To work on the source code, it's better to clone the repository and use an editable package:
 
